@@ -1,0 +1,90 @@
+:root{
+    --shadow:1px 1px 10px #eae5e5, -1px -1px 5px #eae5e5;
+    --white: #fff;
+}
+
+body{
+    background-color: #333;
+ 
+}
+.calculator{
+    width: 300px;
+    height: 500px;
+    background-color: black;
+    margin-left: 35%;
+    margin-right: 50%;
+    border: 2px solid var(--white);
+    border-radius: 20px;
+}
+.calculator p{
+    position: absolute;
+    color: var(--white);
+    margin-left: 10px;
+}
+#kamal{
+    position: absolute;
+    margin-top: 40%;
+    margin-left: 40%;
+    color: #0cf97f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    text-shadow: 3px 4px 10px #05c8e6;
+
+}
+.screen{
+    width: 270px;
+    height: 100px;
+    background-color: rgb(125, 233, 197);
+    border: 1px solid #333;
+    margin-top: 40px;
+    margin-left: 8px;
+    border-radius: 5px;
+    color: var(--white);
+    font-size: 45px;
+    font-style: italic;
+    text-align: right;
+    padding-right: 10px;
+}
+
+button{
+    width: 45px;
+    height: 45px;
+    border: 0.5px solid black;
+    border-radius: 10px;
+    display:inline-block;
+    margin-right: 2px;
+    margin-top: 20px;
+    margin-left: 20px; 
+    font-size: 15px; 
+    box-shadow:var(--shadow);
+    transition: all 0.3s ease;
+}
+.active{
+    box-shadow: inset 2px 2px 5px #eae5e5, inset -2px -5px 5px #eae5e5;
+    transform: scale(0.95);
+    transition: all 0.1 ease;
+
+}
+#all-clear,#delete,#percentage,#plus,#minus,#multiply,#divide{
+    background-color:var(--white);
+    font-weight: bold;
+    
+   
+}
+
+#result{
+    position: absolute;
+    background-color:var(--white);
+    width: 120px;
+    height: 45px;
+    font-weight: bold;
+   
+}
+#zero,#point,#one,#two,#three,#four,#five,#six,#seven,#eight,#nine{
+    border: 1px solid var(--white);
+    background-color: black;
+    color: var(--white);
+    font-size: 15px;
+    font-style: italic;
+}
